@@ -1,5 +1,5 @@
 ---
-title: OpenApi
+title: new-api
 emoji: 🏆
 colorFrom: red
 colorTo: gray
